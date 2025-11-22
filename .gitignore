@@ -1,0 +1,36 @@
+# Archivos compilados
+/build/
+/dist/
+/nbproject/private/
+/nbbuild/
+
+# Archivos de NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Archivos de clase compilados
+*.class
+
+# Archivos de log
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# Carpetas del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de datos
+usuarios.txt
+obras.txt
+ventas.txt
+reporte.txt
+

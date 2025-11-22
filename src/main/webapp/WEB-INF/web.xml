@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee" 
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd">
+    
+    <welcome-file-list>
+        <welcome-file>login.jsp</welcome-file>
+    </welcome-file-list>
+    
+    <servlet>
+        <servlet-name>ServletLogin</servlet-name>
+        <servlet-class>controlador.ServletLogin</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletLogin</servlet-name>
+        <url-pattern>/ServletLogin</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ServletUsuario</servlet-name>
+        <servlet-class>controlador.ServletUsuario</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletUsuario</servlet-name>
+        <url-pattern>/ServletUsuario</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ServletObra</servlet-name>
+        <servlet-class>controlador.ServletObra</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletObra</servlet-name>
+        <url-pattern>/ServletObra</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>ServletVenta</servlet-name>
+        <servlet-class>controlador.ServletVenta</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ServletVenta</servlet-name>
+        <url-pattern>/ServletVenta</url-pattern>
+    </servlet-mapping>
+    
+</web-app>
